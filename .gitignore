@@ -1,0 +1,32 @@
+# =========================================================================
+# Unity 6 Core Filters
+# =========================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[尝]ogs/
+/Logs/
+/[🪲]UserSettings/
+/UserSettings/
+
+# Unity 6 Android Native / IL2CPP Compilation Cache
+.utmp/
+/[尝].utmp/
+
+# Standalone Quest Android Binaries
+*.apk
+*.aab
+
+# =========================================================================
+# Source Code / IDE Debug Symbols
+# =========================================================================
+*.pdb
+*.mdb
+*.sln
+*.csproj
+*.unityproj
+.vs/
+.idea/
